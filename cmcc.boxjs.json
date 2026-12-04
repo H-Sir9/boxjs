@@ -1,0 +1,54 @@
+{
+  "id": "cmcc.helper.sign",
+  "name": "移动和伙伴签到",
+  "author": "@you",
+  "icon": "https://raw.githubusercontent.com/Orz-3/mini/main/Color/10086.png",
+  "repo": "https://github.com/H-Sir9/cmcc-sign",
+  "apps": [
+    {
+      "id": "cmcc.sign",
+      "name": "移动和伙伴签到",
+      "keys": ["cmcc_qwhd_cookie"],
+      "settings": [
+        {
+          "id": "cmcc_qwhd_cookie",
+          "name": "Cookie（必填）",
+          "val": "",
+          "type": "textarea",
+          "placeholder": "qwhd_center_router=ly; QWHD_SESSION_TOKEN=你的token; yx=你的yx值",
+          "autoGrow": true,
+          "rows": 4,
+          "desc": "从 Quantumult X 抓包里复制 /qwhdhub/api/mark/ 任意请求的 Cookie 头。token 约 30 分钟过期，失效后需重新抓包填写。"
+        },
+        {
+          "id": "cmcc_qwhd_referer",
+          "name": "Referer",
+          "val": "https://wx.10086.cn/qwhdhub/qwhdmark/1021122301",
+          "type": "text",
+          "desc": "活动页 Referer，一般不用改；若抓包里有带 token= 的完整 URL，可填进去更稳妥。"
+        },
+        {
+          "id": "cmcc_qwhd_claim",
+          "name": "自动领取累计奖励",
+          "val": true,
+          "type": "boolean",
+          "desc": "签到后自动领取已达成的累计签到奖励（如 2 签 500MB 日包）。"
+        },
+        {
+          "id": "cmcc_qwhd_dryrun",
+          "name": "DRY-RUN 只查询",
+          "val": false,
+          "type": "boolean",
+          "desc": "开启后只查询状态，不提交签到和领奖；用于验证 Cookie 是否有效。"
+        }
+      ],
+      "author": "@you",
+      "repo": "https://github.com/H-Sir9/cmcc-sign/blob/main/cmcc-sign.js",
+      "script": "https://raw.githubusercontent.com/H-Sir9/cmcc-sign/main/cmcc-sign.js",
+      "icons": [
+        "https://raw.githubusercontent.com/Orz-3/mini/main/Alpha/10086.png",
+        "https://raw.githubusercontent.com/Orz-3/mini/main/Color/10086.png"
+      ]
+    }
+  ]
+}
