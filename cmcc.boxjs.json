@@ -3,7 +3,7 @@
   "name": "移动和伙伴签到",
   "author": "@you",
   "icon": "https://raw.githubusercontent.com/Orz-3/mini/main/Color/10086.png",
-  "repo": "https://github.com/H-Sir9/cmcc-sign",
+  "repo": "https://github.com/H-Sir9/boxjs",
   "apps": [
     {
       "id": "cmcc.sign",
@@ -43,8 +43,8 @@
         }
       ],
       "author": "@you",
-      "repo": "https://github.com/H-Sir9/cmcc-sign/blob/main/cmcc-sign.js",
-      "script": "https://raw.githubusercontent.com/H-Sir9/cmcc-sign/main/cmcc-sign.js",
+      "repo": "https://github.com/H-Sir9/boxjs/blob/main/cmcc-sign.js",
+      "script": "https://raw.githubusercontent.com/H-Sir9/boxjs/main/cmcc-sign.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/main/Alpha/10086.png",
         "https://raw.githubusercontent.com/Orz-3/mini/main/Color/10086.png"
