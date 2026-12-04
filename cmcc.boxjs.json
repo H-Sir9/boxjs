@@ -8,24 +8,45 @@
     {
       "id": "cmcc.sign",
       "name": "移动和伙伴签到",
-      "keys": ["cmcc_qwhd_cookie"],
+      "keys": [
+        "cmcc_qwhd_cookie",
+        "cmcc_qwhd_referer",
+        "cmcc_qwhd_loginurl",
+        "cmcc_qwhd_loginbody"
+      ],
       "settings": [
         {
           "id": "cmcc_qwhd_cookie",
-          "name": "Cookie（必填）",
+          "name": "Cookie（自动抓取）",
           "val": "",
           "type": "textarea",
-          "placeholder": "qwhd_center_router=ly; QWHD_SESSION_TOKEN=你的token; yx=你的yx值",
+          "placeholder": "由重写自动填入，无需手动填写",
           "autoGrow": true,
           "rows": 4,
-          "desc": "从 Quantumult X 抓包里复制 /qwhdhub/api/mark/ 任意请求的 Cookie 头。token 约 30 分钟过期，失效后需重新抓包填写。"
+          "desc": "在中国移动 APP 内打开一次活动页，重写会自动抓取含 QWHD_SESSION_TOKEN 的 Cookie 写到这里。签到脚本会在签到前用下面的登录凭证自动续期，无需每天重新抓包。"
         },
         {
           "id": "cmcc_qwhd_referer",
-          "name": "Referer",
+          "name": "Referer（自动抓取）",
           "val": "https://wx.10086.cn/qwhdhub/qwhdmark/1021122301",
           "type": "text",
-          "desc": "活动页 Referer，一般不用改；若抓包里有带 token= 的完整 URL，可填进去更稳妥。"
+          "desc": "活动页 Referer，重写抓包时会自动更新，一般不用手动改。"
+        },
+        {
+          "id": "cmcc_qwhd_loginurl",
+          "name": "登录凭证 URL（自动抓取）",
+          "val": "",
+          "type": "textarea",
+          "placeholder": "由重写自动填入，无需手动填写",
+          "desc": "appTokenLogin 的完整 URL（含 sid）。在中国移动 APP 内打开一次活动页后由重写自动填入。签到脚本用它自动续期 session token。此项自动维护，不要手动改。"
+        },
+        {
+          "id": "cmcc_qwhd_loginbody",
+          "name": "登录凭证 Body（自动抓取）",
+          "val": "",
+          "type": "textarea",
+          "placeholder": "由重写自动填入，无需手动填写",
+          "desc": "appTokenLogin 的请求体（含 jwtToken/token）。在中国移动 APP 内打开一次活动页后由重写自动填入。此项自动维护，不要手动改。"
         },
         {
           "id": "cmcc_qwhd_claim",
@@ -39,7 +60,7 @@
           "name": "DRY-RUN 只查询",
           "val": false,
           "type": "boolean",
-          "desc": "开启后只查询状态，不提交签到和领奖；用于验证 Cookie 是否有效。"
+          "desc": "开启后只查询状态，不提交签到和领奖；用于验证凭证是否有效。"
         }
       ],
       "author": "@you",
