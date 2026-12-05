@@ -111,7 +111,7 @@
         {
           "id": "wxpay_user_agent",
           "name": "User-Agent（自动抓取）",
-          "val": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81(0x18005125) NetType/4G Language/zh_CN",
+          "val": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81(0x18005125) NetType/WIFI Language/zh_CN",
           "type": "text",
           "desc": "微信请求头 User-Agent，重写抓包时会自动更新，一般不用手动改。"
         },

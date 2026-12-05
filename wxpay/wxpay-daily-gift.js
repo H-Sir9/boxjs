@@ -20,7 +20,7 @@ const { log, getdata, notify, done, request } = ctx;
 
 const BASE = 'https://discount.wxpapp.wechatpay.cn';
 const APPID = 'wxdb3c0e388702f785';
-const DEFAULT_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81(0x18005125) NetType/4G Language/zh_CN';
+const DEFAULT_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81(0x18005125) NetType/WIFI Language/zh_CN';
 const DEFAULT_REFERER = 'https://servicewechat.com/wxdb3c0e388702f785/242/page-frame.html';
 
 function boolVal(v, def) {
