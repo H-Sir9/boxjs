@@ -132,7 +132,13 @@
       ],
       "author": "@H-Sir9",
       "repo": "https://github.com/H-Sir9/boxjs/blob/main/wxpay/wxpay-daily-gift.js",
-      "script": "https://raw.githubusercontent.com/H-Sir9/boxjs/main/wxpay/wxpay-daily-gift.js"
+      "script": "https://raw.githubusercontent.com/H-Sir9/boxjs/main/wxpay/wxpay-daily-gift.js",
+      "tasks": [
+        {
+          "cron": "30 10 * * *",
+          "script": "https://raw.githubusercontent.com/H-Sir9/boxjs/main/wxpay/wxpay-daily-gift.js"
+        }
+      ]
     }
   ]
 }
