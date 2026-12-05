@@ -1,0 +1,71 @@
+{
+  "id": "wxpay.helper.dailygift",
+  "name": "微信支付每日礼券",
+  "author": "@H-Sir9",
+  "repo": "https://github.com/H-Sir9/boxjs",
+  "apps": [
+    {
+      "id": "wxpay.daily.gift",
+      "name": "微信支付每日礼券",
+      "keys": [
+        "wxpay_session_token",
+        "wxpay_jscode",
+        "wxpay_track_id",
+        "wxpay_user_agent",
+        "wxpay_referer"
+      ],
+      "settings": [
+        {
+          "id": "wxpay_session_token",
+          "name": "session-token（自动抓取）",
+          "val": "",
+          "type": "textarea",
+          "placeholder": "由重写自动填入，无需手动填写",
+          "autoGrow": true,
+          "rows": 3,
+          "desc": "微信支付礼券接口的鉴权头。在微信里打开一次领好礼页后，由 QX 重写自动写入这里。失效时重新打开领好礼页即可自动刷新。"
+        },
+        {
+          "id": "wxpay_jscode",
+          "name": "jscode（自动抓取）",
+          "val": "",
+          "type": "text",
+          "placeholder": "由重写自动填入，无需手动填写",
+          "desc": "领好礼接口请求头 jscode，由重写自动写入，一般不用手动改。"
+        },
+        {
+          "id": "wxpay_track_id",
+          "name": "X-Track-Id（自动抓取）",
+          "val": "",
+          "type": "text",
+          "placeholder": "由重写自动填入，无需手动填写",
+          "desc": "领好礼接口请求头 X-Track-Id，由重写自动写入，一般不用手动改。"
+        },
+        {
+          "id": "wxpay_user_agent",
+          "name": "User-Agent（自动抓取）",
+          "val": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.81(0x18005125) NetType/4G Language/zh_CN",
+          "type": "text",
+          "desc": "微信请求头 User-Agent，重写抓包时会自动更新，一般不用手动改。"
+        },
+        {
+          "id": "wxpay_referer",
+          "name": "Referer（自动抓取）",
+          "val": "https://servicewechat.com/wxdb3c0e388702f785/242/page-frame.html",
+          "type": "text",
+          "desc": "领好礼页 Referer，重写抓包时会自动更新，一般不用手动改。"
+        },
+        {
+          "id": "wxpay_dryrun",
+          "name": "DRY-RUN 只查询",
+          "val": false,
+          "type": "boolean",
+          "desc": "开启后只查询礼券和余额，不实际领取；用于验证凭证是否有效。"
+        }
+      ],
+      "author": "@H-Sir9",
+      "repo": "https://github.com/H-Sir9/boxjs/blob/main/wxpay/wxpay-daily-gift.js",
+      "script": "https://raw.githubusercontent.com/H-Sir9/boxjs/main/wxpay/wxpay-daily-gift.js"
+    }
+  ]
+}
